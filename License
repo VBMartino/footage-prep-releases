@@ -1,0 +1,35 @@
+PROPRIETARY SOFTWARE LICENSE AND INTERIM ACCESS AGREEMENT
+
+Copyright (c) 2026 Helios Labs. All Rights Reserved.
+
+1. PARTIES AND PURPOSE
+This Proprietary Software License and Interim Access Agreement ("Agreement") is entered into between Helios Labs ("Licensor") and Nita's Fluid Woodworks ("Licensee"). This repository is hosted on GitHub solely as a private delivery mechanism to allow Licensee to access and download the software contained herein ("Software").
+
+2. OWNERSHIP AND RESERVATION OF RIGHTS
+Helios Labs retains sole and exclusive ownership of all right, title, and interest in and to the Software, including all source code, compiled binaries, architecture, documentation, updates, and derivative works created by Licensor. Nothing in this Agreement transfers intellectual property ownership to Licensee or grants any open-source or public license.
+
+3. STRICT PROHIBITION ON PUBLIC OR THIRD-PARTY USE
+This Software is NOT open-source or available for public use. No license or permission is granted to the general public or any third party. Any individual or entity other than Licensee who views, clones, forks, downloads, copies, modifies, or distributes any portion of this repository without prior written authorization from Helios Labs is strictly prohibited and infringes Licensor's copyright.
+
+4. LICENSE GRANT TO LICENSEE
+Subject to the terms of this Agreement, Helios Labs grants Nita's Fluid Woodworks a non-transferable, worldwide license to access, download, install, and use the Software in its latest form in any manner desired for Licensee's business, creative, or operational purposes. Licensee may not publicly release, open-source, sublicense, sell, or distribute the Software or any underlying source code to unrelated third parties unless expressly agreed in a separate written agreement.
+
+5. ACCESS TO LATEST RELEASES
+During the term of this Agreement, Licensee is authorized to download and utilize the latest versions, patches, and updates of the Software made available by Helios Labs in this repository.
+
+6. PENDING COMMERCIAL, EXCLUSIVITY, AND REVENUE-SHARING TERMS
+The Parties acknowledge that definitive commercial terms—including potential exclusivity rights, royalty structures, mutual benefit profit-sharing arrangements, and the accounting or separation of development costs—are currently under good-faith negotiation. 
+
+Until both Parties execute a formal written Commercial and Royalty Addendum:
+(a) Helios Labs retains full ownership of the Software;
+(b) Nita's Fluid Woodworks retains the operational usage rights granted in Section 4; and
+(c) Neither Party waives any right to negotiate exclusivity, royalties, profit splits, or development cost recovery in that subsequent agreement.
+
+7. CONFIDENTIALITY
+If Licensee is granted access to raw source code, build configurations, or internal documentation rather than compiled deliverables alone, Licensee agrees to treat such materials as confidential and limit access strictly to authorized personnel within Nita's Fluid Woodworks.
+
+8. DISCLAIMER OF WARRANTIES AND LIMITATION OF LIABILITY
+Because the Software is provided under an interim arrangement while commercial terms are finalized, it is provided "AS IS" without warranties of any kind, express or implied. In no event shall Helios Labs be liable for indirect, incidental, or consequential damages arising out of the use or inability to use the Software.
+
+9. GOVERNING LAW
+This Agreement shall be governed by and construed in accordance with the laws of the State of Michigan, without regard to conflict-of-law principles.
